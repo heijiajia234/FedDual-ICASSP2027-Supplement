@@ -1,0 +1,4 @@
+setting,fedmrl_dual_local_acc,fedmrl_dual_local_std,feddual_local_acc,feddual_local_std,delta_local_points,source
+"Grayscale alpha=0.5",81.45,0.56,91.53,0.29,10.08,"Submitted Table 1 and Sec. 3.2"
+"CIFAR-10 alpha=1",53.12,2.18,63.41,0.74,10.29,"Submitted Table 1 and Sec. 3.2"
+"Office-31 alpha=0.5",74.32,0.87,80.06,0.41,5.74,"Submitted Table 1 and Sec. 3.2"

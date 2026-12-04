@@ -1,0 +1,11 @@
+quantity,value,unit,note
+training_flops_per_round,240.648,TFLOPs,"Submitted Sec. 3.5; forward and backward passes; displayed value"
+scoring_flops_per_round,240.807,TFLOPs,"Submitted Sec. 3.5; dual-view scoring over 4000 examples per client; displayed value"
+training_total_115_rounds,27.674,PFLOPs,"Submitted Table 4 reported total"
+scoring_total_115_rounds,27.693,PFLOPs,"Submitted Table 4 reported total"
+combined_total_115_rounds,55.367,PFLOPs,"Submitted Table 4 reported total"
+communication_rounds,115,rounds,"FedDual convergence/cost-accounting rounds in submitted Table 4"
+saaf_params_grayscale,3.01,M,"Submitted Sec. 3.5"
+saaf_params_rgb_min,3.15,M,"Submitted Sec. 3.5"
+saaf_params_rgb_max,14.17,M,"Submitted Sec. 3.5"
+efficiency_advantage_claimed,false,boolean,"Different estimation scopes; Table 4 is a magnitude reference only"

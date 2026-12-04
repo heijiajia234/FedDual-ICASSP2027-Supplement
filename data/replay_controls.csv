@@ -1,0 +1,7 @@
+method,local_acc,local_std,global_acc,global_std,runs,setting,source,evidence_type
+"FedDual (dual-view replay)",91.53,0.29,89.93,0.49,3,"Grayscale alpha=0.5; per-client buffer=3000; full SAAF","Submitted Tables 1 and 3",submitted
+"Local-gradient only",86.0,,81.5,,not_reported,"Grayscale alpha=0.5; per-client buffer=3000; full SAAF","Submitted Table 3",submitted
+"Global-gradient only",83.3,,84.7,,not_reported,"Grayscale alpha=0.5; per-client buffer=3000; full SAAF","Submitted Table 3",submitted
+"Random replay",87.3,,86.2,,1,"Grayscale alpha=0.5; per-client buffer=3000; full SAAF; matched architecture and budget","New response experiment",new_single_run
+"Reservoir replay",87.7,,86.5,,1,"Grayscale alpha=0.5; per-client buffer=3000; full SAAF; matched architecture and budget","New response experiment",new_single_run
+"Class-balanced replay",87.9,,86.5,,1,"Grayscale alpha=0.5; per-client buffer=3000; full SAAF; matched architecture and budget","New response experiment",new_single_run
